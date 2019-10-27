@@ -15,6 +15,7 @@ Each line in the extractions file reports the STR sequence extracted from the li
 
 **Sequences file**
 Each line in the sequences file reports the read counts for a unique STR sequence. Each line contains results information separated by colons and informs the STR locus, the extracted sequence, reads in forward orientation, reads in reverse orientation, total reads, and the allele name/number calculated from the sequence.
+
 > DYS389I,TCTGTCTGTCTGTCTATCTATCTATCTATCTATCTATCTATCTATCTATCTA,5780,0,5780,13
 
 ## Custom model training
